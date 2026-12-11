@@ -31,7 +31,7 @@
     "README.md"
   ],
   "peerDependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.1",
     "react": "^19.3.0",
     "tansy": "^0.1.1"
   },

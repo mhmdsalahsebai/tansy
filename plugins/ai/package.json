@@ -32,16 +32,16 @@
     "README.md"
   ],
   "peerDependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.1",
     "react": "^19.3.0",
     "tansy": "^0.1.1"
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.176",
+    "@ai-sdk/react": "^4.0.196",
     "ai": "^7.0.172",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@lobehub/icons-static-svg": "^1.103.0"
+    "@lobehub/icons-static-svg": "^1.107.0"
   }
 }
